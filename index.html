@@ -3,496 +3,647 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VithoTech - Custom Apps, Websites & AI Solutions</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>VithoTech — Custom Apps, Websites & AI Solutions</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <div class="nav-wrapper">
-                <div class="logo">
-                    <span class="logo-text">Vitho<span class="logo-accent">Tech</span></span>
-                </div>
-                <ul class="nav-links">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#contact" class="nav-link cta-btn">Get Started</a></li>
-                </ul>
-                <div class="mobile-menu-toggle" id="mobileMenuToggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
+
+<!-- =========  NAVBAR  ========= -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-v">V</span><span class="logo-rest">itho</span><span class="logo-tech">Tech</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"   class="nl">Home</a></li>
+      <li><a href="#services" class="nl">Services</a></li>
+      <li><a href="#projects" class="nl">Projects</a></li>
+      <li><a href="#about"  class="nl">About</a></li>
+      <li><a href="#contact" class="nl nl-cta">Get Started</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- =========  HERO  ========= -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-lines"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-badge"><span class="badge-dot"></span> Now accepting new projects in 2026</div>
+    <h1 class="hero-title">
+      We Build <span class="ht-line">Digital Products</span><br>
+      That <span class="ht-gradient">Drive Results</span>
+    </h1>
+    <p class="hero-sub">
+      Custom apps, responsive websites, and AI-powered solutions for startups and enterprises.<br>
+      From concept to deployment — Pune's most trusted tech partner.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Start a Project →</a>
+      <a href="#projects" class="btn-ghost">See Our Work</a>
+    </div>
+    <div class="hero-pills">
+      <span>React &amp; Next.js</span>
+      <span>Flutter &amp; Mobile</span>
+      <span>AI Integration</span>
+      <span>Node.js APIs</span>
+      <span>Cloud &amp; DevOps</span>
+    </div>
+    <div class="hero-stats">
+      <div class="hs"><span class="hs-num" data-target="50">20</span><span class="hs-plus">+</span><small>Projects Delivered</small></div>
+      <div class="hs-div"></div>
+      <div class="hs"><span class="hs-num" data-target="98">100</span><span class="hs-plus">%</span><small>Client Satisfaction</small></div>
+      <div class="hs-div"></div>
+      <div class="hs"><span class="hs-num" data-target="3">4</span><span class="hs-plus">+</span><small>Years Experience</small></div>
+      <div class="hs-div"></div>
+      <div class="hs"><span>24/7</span><small>Support</small></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- =========  MARQUEE  ========= -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Custom Web Apps</span><span class="dot">◆</span>
+    <span>Mobile Development</span><span class="dot">◆</span>
+    <span>AI Integration</span><span class="dot">◆</span>
+    <span>Cloud Architecture</span><span class="dot">◆</span>
+    <span>E-Commerce</span><span class="dot">◆</span>
+    <span>API Development</span><span class="dot">◆</span>
+    <span>UI/UX Design</span><span class="dot">◆</span>
+    <span>DevOps & CI/CD</span><span class="dot">◆</span>
+    <span>Custom Web Apps</span><span class="dot">◆</span>
+    <span>Mobile Development</span><span class="dot">◆</span>
+    <span>AI Integration</span><span class="dot">◆</span>
+    <span>Cloud Architecture</span><span class="dot">◆</span>
+    <span>E-Commerce</span><span class="dot">◆</span>
+    <span>API Development</span><span class="dot">◆</span>
+    <span>UI/UX Design</span><span class="dot">◆</span>
+    <span>DevOps & CI/CD</span><span class="dot">◆</span>
+  </div>
+</div>
+
+<!-- =========  SERVICES  ========= -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="sec-label">What We Offer</div>
+    <h2 class="sec-title">Premium <span class="grad">Services</span></h2>
+    <p class="sec-sub">End-to-end digital solutions built for scale, performance, and your bottom line.</p>
+
+    <div class="services-grid">
+
+      <div class="svc-card svc-featured">
+        <div class="svc-tag">Most Popular</div>
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="18" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M11 28h10M16 22v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-background">
-            <div class="gradient-sphere sphere-1"></div>
-            <div class="gradient-sphere sphere-2"></div>
-            <div class="gradient-sphere sphere-3"></div>
+        <h3>Custom Web Development</h3>
+        <p>Pixel-perfect, blazing-fast websites and web apps built with React, Next.js, and modern stacks that convert visitors into customers.</p>
+        <ul>
+          <li>Responsive across all devices</li>
+          <li>SEO-optimized from the ground up</li>
+          <li>CMS &amp; third-party integrations</li>
+          <li>Performance &lt; 2s load time</li>
+        </ul>
+        <div class="svc-footer">
+          <span>Starting ₹15,000</span>
+          <a href="#contact">Get Quote →</a>
         </div>
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        Transform Your Vision Into 
-                        <span class="gradient-text">Digital Reality</span>
-                    </h1>
-                    <p class="hero-subtitle">
-                        We build cutting-edge custom applications, stunning websites, and AI-powered solutions 
-                        that drive real business results. From concept to deployment, we're your technology partner.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Start Your Project</a>
-                        <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
-                    </div>
-                    <div class="hero-stats">
-                        <div class="stat">
-                            <span class="stat-number">50+</span>
-                            <span class="stat-label">Projects Delivered</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">98%</span>
-                            <span class="stat-label">Client Satisfaction</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">24/7</span>
-                            <span class="stat-label">Support Available</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none"><rect x="10" y="2" width="12" height="28" rx="3" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="26" r="1.2" fill="currentColor"/></svg>
         </div>
-        <div class="scroll-indicator">
-            <span>Scroll to explore</span>
-            <div class="scroll-arrow"></div>
+        <h3>Mobile App Development</h3>
+        <p>Cross-platform iOS & Android apps with Flutter that feel truly native — smooth, fast, and beautiful.</p>
+        <ul>
+          <li>iOS &amp; Android from one codebase</li>
+          <li>Push notifications &amp; analytics</li>
+          <li>Play Store &amp; App Store deployment</li>
+          <li>Offline-first architecture</li>
+        </ul>
+        <div class="svc-footer">
+          <span>Starting ₹25,000</span>
+          <a href="#contact">Get Quote →</a>
         </div>
-    </section>
+      </div>
 
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">What We Offer</span>
-                <h2 class="section-title">Our Premium Services</h2>
-                <p class="section-description">
-                    Comprehensive digital solutions tailored to your business needs
-                </p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                            <line x1="8" y1="21" x2="16" y2="21"></line>
-                            <line x1="12" y1="17" x2="12" y2="21"></line>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Custom Web Development</h3>
-                    <p class="service-description">
-                        Beautiful, responsive websites built with modern technologies. From landing pages to complex web applications.
-                    </p>
-                    <ul class="service-features">
-                        <li>Responsive Design</li>
-                        <li>SEO Optimized</li>
-                        <li>Fast Performance</li>
-                        <li>CMS Integration</li>
-                    </ul>
-                </div>
-
-                <div class="service-card featured">
-                    <div class="featured-badge">Most Popular</div>
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
-                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Mobile App Development</h3>
-                    <p class="service-description">
-                        Native and cross-platform mobile applications that deliver exceptional user experiences on iOS and Android.
-                    </p>
-                    <ul class="service-features">
-                        <li>iOS & Android</li>
-                        <li>React Native/Flutter</li>
-                        <li>Push Notifications</li>
-                        <li>Analytics Integration</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
-                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">AI Integration</h3>
-                    <p class="service-description">
-                        Harness the power of artificial intelligence. Custom AI solutions, chatbots, automation, and machine learning.
-                    </p>
-                    <ul class="service-features">
-                        <li>Custom AI Models</li>
-                        <li>Chatbot Development</li>
-                        <li>Process Automation</li>
-                        <li>Data Analytics</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <line x1="2" y1="12" x2="22" y2="12"></line>
-                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">E-Commerce Solutions</h3>
-                    <p class="service-description">
-                        Complete online store setup with payment gateways, inventory management, and seamless checkout experiences.
-                    </p>
-                    <ul class="service-features">
-                        <li>Custom Storefronts</li>
-                        <li>Payment Integration</li>
-                        <li>Inventory Management</li>
-                        <li>Analytics Dashboard</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Cloud & DevOps</h3>
-                    <p class="service-description">
-                        Scalable cloud infrastructure, CI/CD pipelines, and DevOps solutions for modern application deployment.
-                    </p>
-                    <ul class="service-features">
-                        <li>AWS/Azure/GCP</li>
-                        <li>Docker & Kubernetes</li>
-                        <li>CI/CD Pipelines</li>
-                        <li>Monitoring & Scaling</li>
-                    </ul>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Maintenance & Support</h3>
-                    <p class="service-description">
-                        Ongoing technical support, updates, security patches, and performance optimization for your applications.
-                    </p>
-                    <ul class="service-features">
-                        <li>24/7 Monitoring</li>
-                        <li>Regular Updates</li>
-                        <li>Security Patches</li>
-                        <li>Performance Optimization</li>
-                    </ul>
-                </div>
-            </div>
+      <div class="svc-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 4l4 8h8l-6.5 5 2.5 8L16 20l-8 5 2.5-8L4 12h8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
         </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section class="portfolio" id="portfolio">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">Our Work</span>
-                <h2 class="section-title">Recent Projects</h2>
-                <p class="section-description">
-                    Explore some of our latest success stories
-                </p>
-            </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <div class="portfolio-overlay">
-                            <h3>LuxeStore</h3>
-                            <p>Full-Featured E-Commerce Platform with Payment Gateway Integration</p>
-                            <span class="portfolio-category">E-Commerce • 2024</span>
-                            <div class="portfolio-tags">
-                                <span>React</span>
-                                <span>Node.js</span>
-                                <span>Stripe</span>
-                                <span>MongoDB</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image portfolio-2">
-                        <div class="portfolio-overlay">
-                            <h3>FoodieHub</h3>
-                            <p>Restaurant Management & Online Ordering System</p>
-                            <span class="portfolio-category">Web + Mobile App • 2024</span>
-                            <div class="portfolio-tags">
-                                <span>Flutter</span>
-                                <span>Firebase</span>
-                                <span>Payment APIs</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image portfolio-3">
-                        <div class="portfolio-overlay">
-                            <h3>SmartDoc AI</h3>
-                            <p>AI-Powered Document Processing & Analysis Tool</p>
-                            <span class="portfolio-category">AI Solution • 2024</span>
-                            <div class="portfolio-tags">
-                                <span>Python</span>
-                                <span>OpenAI</span>
-                                <span>FastAPI</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image portfolio-4">
-                        <div class="portfolio-overlay">
-                            <h3>RealEstate Pro</h3>
-                            <p>Property Listing Platform with Virtual Tours</p>
-                            <span class="portfolio-category">Web Application • 2023</span>
-                            <div class="portfolio-tags">
-                                <span>Next.js</span>
-                                <span>PostgreSQL</span>
-                                <span>3D Tours</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image portfolio-5">
-                        <div class="portfolio-overlay">
-                            <h3>EduLearn</h3>
-                            <p>E-Learning Platform with Live Classes & Assessments</p>
-                            <span class="portfolio-category">EdTech • 2024</span>
-                            <div class="portfolio-tags">
-                                <span>React</span>
-                                <span>WebRTC</span>
-                                <span>AWS</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image portfolio-6">
-                        <div class="portfolio-overlay">
-                            <h3>InventoryPro</h3>
-                            <p>Complete Inventory Management System for Retail Businesses</p>
-                            <span class="portfolio-category">Business Software • 2023</span>
-                            <div class="portfolio-tags">
-                                <span>Vue.js</span>
-                                <span>Express</span>
-                                <span>MySQL</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <h3>AI Integration</h3>
+        <p>Embed intelligence into your product. Custom chatbots, document processing, automation, and ML-powered features.</p>
+        <ul>
+          <li>LLM-powered chatbots</li>
+          <li>Document OCR &amp; extraction</li>
+          <li>Workflow automation</li>
+          <li>Predictive analytics</li>
+        </ul>
+        <div class="svc-footer">
+          <span>Starting ₹20,000</span>
+          <a href="#contact">Get Quote →</a>
         </div>
-    </section>
+      </div>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-text">
-                    <span class="section-label">About VithoTech</span>
-                    <h2 class="section-title">Building Digital Excellence Since Day One</h2>
-                    <p class="about-description">
-                        At VithoTech, we're passionate about transforming ideas into exceptional digital experiences. 
-                        Our team of skilled developers, designers, and AI specialists work together to deliver 
-                        solutions that don't just meet expectations—they exceed them.
-                    </p>
-                    <div class="about-features">
-                        <div class="about-feature">
-                            <div class="feature-icon">✓</div>
-                            <div>
-                                <h4>Expert Team</h4>
-                                <p>Certified developers with years of experience</p>
-                            </div>
-                        </div>
-                        <div class="about-feature">
-                            <div class="feature-icon">✓</div>
-                            <div>
-                                <h4>Agile Development</h4>
-                                <p>Fast, iterative delivery with regular updates</p>
-                            </div>
-                        </div>
-                        <div class="about-feature">
-                            <div class="feature-icon">✓</div>
-                            <div>
-                                <h4>Client-Focused</h4>
-                                <p>Your success is our priority, always</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-visual">
-                    <div class="tech-stack">
-                        <div class="tech-item">React</div>
-                        <div class="tech-item">Node.js</div>
-                        <div class="tech-item">Python</div>
-                        <div class="tech-item">AI/ML</div>
-                        <div class="tech-item">AWS</div>
-                        <div class="tech-item">Flutter</div>
-                        <div class="tech-item">Next.js</div>
-                        <div class="tech-item">MongoDB</div>
-                    </div>
-                </div>
-            </div>
+      <div class="svc-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.8"/><path d="M16 4c-4 4-4 20 0 24M16 4c4 4 4 20 0 24M4 16h24" stroke="currentColor" stroke-width="1.5"/></svg>
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">Get In Touch</span>
-                <h2 class="section-title">Let's Build Something Amazing Together</h2>
-                <p class="section-description">
-                    Ready to start your project? Contact us today for a free consultation
-                </p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Email</h4>
-                            <p><a href="mailto:hello@vithotech.com">hello@vithotech.com</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                                <circle cx="12" cy="10" r="3"></circle>
-                            </svg>
-                        </div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Pune, Maharashtra, India</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="tel" id="phone" placeholder="Phone Number" required>
-                        </div>
-                        <div class="form-group">
-                            <select id="service" required>
-                                <option value="">Select Service</option>
-                                <option value="web">Web Development</option>
-                                <option value="mobile">Mobile App</option>
-                                <option value="ai">AI Integration</option>
-                                <option value="ecommerce">E-Commerce</option>
-                                <option value="cloud">Cloud & DevOps</option>
-                                <option value="other">Other</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" rows="4" placeholder="Tell us about your project..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-                    </form>
-                    <div class="form-success" id="formSuccess">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                        </svg>
-                        <h3>Thank You!</h3>
-                        <p>We've received your message and will get back to you within 24 hours.</p>
-                    </div>
-                </div>
-            </div>
+        <h3>E-Commerce Solutions</h3>
+        <p>Complete online stores with payment gateways, inventory, and analytics dashboards that drive sales.</p>
+        <ul>
+          <li>Razorpay / Stripe / PayU</li>
+          <li>Inventory &amp; order management</li>
+          <li>Custom storefront design</li>
+          <li>Analytics dashboard</li>
+        </ul>
+        <div class="svc-footer">
+          <span>Starting ₹18,000</span>
+          <a href="#contact">Get Quote →</a>
         </div>
-    </section>
+      </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <div class="logo">
-                        <span class="logo-text">Vitho<span class="logo-accent">Tech</span></span>
-                    </div>
-                    <p>Transforming ideas into digital excellence</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#portfolio">Portfolio</a></li>
-                        <li><a href="#about">About</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#services">Web Development</a></li>
-                        <li><a href="#services">Mobile Apps</a></li>
-                        <li><a href="#services">AI Solutions</a></li>
-                        <li><a href="#services">E-Commerce</a></li>
-                    </ul>
-                </div>
-                <div class="footer-social">
-                    <h4>Follow Us</h4>
-                    <div class="social-links">
-                        <a href="#" class="social-link">LinkedIn</a>
-                        <a href="#" class="social-link">Twitter</a>
-                        <a href="#" class="social-link">GitHub</a>
-                        <a href="#" class="social-link">Instagram</a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 VithoTech. All rights reserved.</p>
-            </div>
+      <div class="svc-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="10" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="18" y="4" width="10" height="24" rx="2" stroke="currentColor" stroke-width="1.8"/></svg>
         </div>
-    </footer>
+        <h3>Cloud &amp; DevOps</h3>
+        <p>Scalable AWS/GCP infrastructure, Docker, Kubernetes, and CI/CD pipelines that keep your app running 24/7.</p>
+        <ul>
+          <li>AWS / GCP / DigitalOcean</li>
+          <li>Docker &amp; Kubernetes</li>
+          <li>CI/CD automation</li>
+          <li>99.9% uptime SLA</li>
+        </ul>
+        <div class="svc-footer">
+          <span>Starting ₹12,000</span>
+          <a href="#contact">Get Quote →</a>
+        </div>
+      </div>
 
-    <script src="script.js"></script>
+      <div class="svc-card">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 4v4M8.9 8.9l2.8 2.8M4 16h4M8.9 23.1l2.8-2.8M16 28v-4M23.1 23.1l-2.8-2.8M28 16h-4M23.1 8.9l-2.8 2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="16" r="4" stroke="currentColor" stroke-width="1.8"/></svg>
+        </div>
+        <h3>Maintenance &amp; Support</h3>
+        <p>24/7 monitoring, security patches, performance optimization, and ongoing feature development.</p>
+        <ul>
+          <li>24/7 uptime monitoring</li>
+          <li>Monthly security patches</li>
+          <li>Performance reports</li>
+          <li>Priority bug fixes</li>
+        </ul>
+        <div class="svc-footer">
+          <span>From ₹5,000/mo</span>
+          <a href="#contact">Get Quote →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========  PROJECTS  ========= -->
+<section class="projects section" id="projects">
+  <div class="container">
+    <div class="sec-label">Our Work</div>
+    <h2 class="sec-title">Real Projects, <span class="grad">Real Impact</span></h2>
+    <p class="sec-sub">From agritech to enterprise software — here's what we've built for clients like you.</p>
+
+    <div class="proj-grid">
+
+      <!-- Nursery Management -->
+      <div class="proj-card proj-large">
+        <div class="proj-image" style="background-image:url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&q=80')">
+          <div class="proj-overlay">
+            <div class="proj-cat">Agritech · 2024</div>
+            <h3>NurseryPro — Plant Nursery Management System</h3>
+            <p>A full-featured nursery management platform that handles plant stock, customer orders, billing, employee shifts, and greenhouse monitoring in one unified dashboard.</p>
+            <div class="proj-tags">
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>Razorpay</span>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-num">01</div>
+          <div>
+            <h4>Nursery Management</h4>
+            <p>Complete digital solution for plant nurseries — inventory, orders, billing & greenhouse control</p>
+            <ul class="proj-feats">
+              <li>Real-time plant inventory tracking</li>
+              <li>Customer order & invoice management</li>
+              <li>Greenhouse temp & humidity monitoring</li>
+              <li>Employee shift management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Farm Inventory -->
+      <div class="proj-card">
+        <div class="proj-image" style="background-image:url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=700&q=80')">
+          <div class="proj-overlay">
+            <div class="proj-cat">Agritech · 2024</div>
+            <h3>FarmIQ — Farm Inventory System</h3>
+            <p>Smart inventory management for farms. Track seeds, fertilizers, equipment, and harvest yields with real-time low-stock alerts.</p>
+            <div class="proj-tags">
+              <span>Flutter</span><span>Firebase</span><span>REST APIs</span>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-num">02</div>
+          <div>
+            <h4>Farm Inventory</h4>
+            <p>Digital inventory system for modern farms — seeds, tools, produce & more</p>
+            <ul class="proj-feats">
+              <li>Multi-category stock tracking</li>
+              <li>Automated reorder alerts</li>
+              <li>Harvest yield recording</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Management -->
+      <div class="proj-card">
+        <div class="proj-image" style="background-image:url('https://images.unsplash.com/photo-1586880244406-556ebe35f282?w=700&q=80')">
+          <div class="proj-overlay">
+            <div class="proj-cat">Business Software · 2024</div>
+            <h3>OrderFlow — Order Management Platform</h3>
+            <p>End-to-end order lifecycle management. From placement to dispatch, with real-time tracking, automated invoices, and customer notifications.</p>
+            <div class="proj-tags">
+              <span>Next.js</span><span>PostgreSQL</span><span>Stripe</span>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-num">03</div>
+          <div>
+            <h4>Order Management</h4>
+            <p>Full order lifecycle platform — place, track, dispatch, and invoice</p>
+            <ul class="proj-feats">
+              <li>Multi-channel order intake</li>
+              <li>Real-time dispatch tracking</li>
+              <li>Auto-generated PDF invoices</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plant Tracking -->
+      <div class="proj-card">
+        <div class="proj-image" style="background-image:url('https://images.unsplash.com/photo-1459156212016-c812468e2115?w=700&q=80')">
+          <div class="proj-overlay">
+            <div class="proj-cat">IoT + Agritech · 2024</div>
+            <h3>PlantTrace — IoT Plant Tracking System</h3>
+            <p>QR-code-based plant lifecycle tracking system. Scan any plant to see its history, watering schedule, growth stages, and care logs.</p>
+            <div class="proj-tags">
+              <span>Flutter</span><span>Node.js</span><span>QR/IoT</span><span>AWS</span>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-num">04</div>
+          <div>
+            <h4>Plant Tracking</h4>
+            <p>QR-powered plant lifecycle tracking from seed to sale</p>
+            <ul class="proj-feats">
+              <li>QR scan → full plant history</li>
+              <li>Watering & fertilizing reminders</li>
+              <li>Growth stage photo logs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Employee Attendance -->
+      <div class="proj-card proj-large">
+        <div class="proj-image" style="background-image:url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&q=80')">
+          <div class="proj-overlay">
+            <div class="proj-cat">HR Tech · 2023</div>
+            <h3>AttendEase — Employee Attendance System</h3>
+            <p>Modern HR attendance management with biometric support, face recognition, geo-fencing for field staff, leave management, and automated salary computation.</p>
+            <div class="proj-tags">
+              <span>Flutter</span><span>Spring Boot</span><span>MySQL</span><span>Face API</span>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-num">05</div>
+          <div>
+            <h4>Employee Attendance</h4>
+            <p>Smart HR system — biometric attendance, leave management & payroll</p>
+            <ul class="proj-feats">
+              <li>Face recognition check-in/out</li>
+              <li>GPS geo-fence for field staff</li>
+              <li>Leave &amp; holiday management</li>
+              <li>Auto salary computation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="proj-more">
+      <p>+ More projects in fintech, real estate, e-learning & logistics</p>
+      <a href="#contact" class="btn-primary">Discuss Your Project →</a>
+    </div>
+  </div>
+</section>
+
+<!-- =========  ABOUT  ========= -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="sec-label">Who We Are</div>
+        <h2 class="sec-title">Pune's Go-To <span class="grad">Tech Team</span></h2>
+        <p class="about-desc">
+          VithoTech is a product-focused software studio based in Pune, Maharashtra. We work with early-stage startups, mid-sized businesses, and enterprises to build digital products that genuinely move the needle.
+        </p>
+        <p class="about-desc">
+          Our team combines deep technical expertise with a real understanding of business — we don't just write code, we solve problems. Whether you need a MVP in 4 weeks or a full-scale platform, we're your partners from idea to launch.
+        </p>
+        <div class="about-checks">
+          <div class="ac"><div class="ac-icon">✓</div><div><strong>Expert Team</strong><br><span>Certified full-stack developers with 3+ years of production experience</span></div></div>
+          <div class="ac"><div class="ac-icon">✓</div><div><strong>Agile Delivery</strong><br><span>Weekly sprints, daily updates, and transparent Jira-based project tracking</span></div></div>
+          <div class="ac"><div class="ac-icon">✓</div><div><strong>Client-First</strong><br><span>Direct communication — no account managers, just your dev team</span></div></div>
+          <div class="ac"><div class="ac-icon">✓</div><div><strong>Post-Launch Support</strong><br><span>We stay with you after go-live — maintenance, scaling, and new features</span></div></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=700&q=80" alt="Team working on laptops" class="about-img" />
+          <div class="about-badge ab-1">
+            <svg viewBox="0 0 24 24" fill="none" width="22" height="22"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>ISO-quality delivery process</span>
+          </div>
+          <div class="about-badge ab-2">
+            <strong>50+</strong><span>Projects Delivered</span>
+          </div>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-pill">React / Next.js</div>
+          <div class="tech-pill">Flutter</div>
+          <div class="tech-pill">Node.js</div>
+          <div class="tech-pill">Python / AI</div>
+          <div class="tech-pill">AWS / GCP</div>
+          <div class="tech-pill">Spring Boot</div>
+          <div class="tech-pill">MongoDB</div>
+          <div class="tech-pill">PostgreSQL</div>
+          <div class="tech-pill">Docker</div>
+          <div class="tech-pill">Firebase</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========  TESTIMONIALS  ========= -->
+<section class="testimonials section">
+  <div class="container">
+    <div class="sec-label">Client Reviews</div>
+    <h2 class="sec-title">What Our <span class="grad">Clients Say</span></h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"VithoTech delivered our nursery management system in just 6 weeks. The quality was outstanding and they were available on WhatsApp at all hours. Highly recommended for any agri-tech project."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=80&q=80" alt="Rajesh Patil" />
+          <div><strong>Rajesh Patil</strong><span>Owner, Green Roots Nursery, Pune</span></div>
+        </div>
+      </div>
+      <div class="testi-card testi-featured">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The employee attendance system they built for us saved 10+ hours of manual work every month. Face recognition works perfectly even for our field staff. Professional team, on-time delivery."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&q=80" alt="Priya Sharma" />
+          <div><strong>Priya Sharma</strong><span>HR Manager, AgriCorp India</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Our e-commerce revenue went up 40% after VithoTech revamped our ordering platform. The UI is clean, checkout is seamless, and the admin dashboard is exactly what we needed."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Amit Kulkarni" />
+          <div><strong>Amit Kulkarni</strong><span>Founder, FreshFarm Exports</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========  PROCESS  ========= -->
+<section class="process section">
+  <div class="container">
+    <div class="sec-label">How We Work</div>
+    <h2 class="sec-title">Our <span class="grad">Process</span></h2>
+    <div class="process-steps">
+      <div class="ps">
+        <div class="ps-icon">💬</div>
+        <div class="ps-num">01</div>
+        <h4>Discovery Call</h4>
+        <p>Free 30-min call to understand your goals, timeline, and budget. No obligation.</p>
+      </div>
+      <div class="ps-arrow">→</div>
+      <div class="ps">
+        <div class="ps-icon">📐</div>
+        <div class="ps-num">02</div>
+        <h4>Design & Prototype</h4>
+        <p>Figma wireframes and interactive prototype for your approval before we write a line of code.</p>
+      </div>
+      <div class="ps-arrow">→</div>
+      <div class="ps">
+        <div class="ps-icon">⚙️</div>
+        <div class="ps-num">03</div>
+        <h4>Agile Development</h4>
+        <p>Weekly sprint deliverables. You see progress every 7 days and can provide feedback in real time.</p>
+      </div>
+      <div class="ps-arrow">→</div>
+      <div class="ps">
+        <div class="ps-icon">🚀</div>
+        <div class="ps-num">04</div>
+        <h4>Launch & Support</h4>
+        <p>Go-live with full deployment, documentation, and 3 months of free post-launch support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========  CONTACT  ========= -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-left">
+        <div class="sec-label">Get In Touch</div>
+        <h2 class="sec-title">Let's Build <span class="grad">Something Great</span></h2>
+        <p>Ready to turn your idea into a product? Tell us about your project and we'll get back to you within 2 hours.</p>
+
+        <div class="contact-cards">
+          <a href="tel:+917447769553" class="cc">
+            <div class="cc-icon">📞</div>
+            <div>
+              <strong>Call Us</strong>
+              <span>+91 74477 69553</span>
+            </div>
+          </a>
+          <a href="mailto:vithotech@gmail.com" class="cc">
+            <div class="cc-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <span>vithotech@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://wa.me/917447769553" target="_blank" class="cc">
+            <div class="cc-icon">💬</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>+91 74477 69553</span>
+            </div>
+          </a>
+          <div class="cc">
+            <div class="cc-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <span>Pune, Maharashtra, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="availability">
+          <div class="avail-dot"></div>
+          <span>Available for new projects — typical response &lt; 2 hours</span>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="fg">
+              <label>Your Name</label>
+              <input type="text" id="name" placeholder="Rajesh Patil" required />
+            </div>
+            <div class="fg">
+              <label>Email Address</label>
+              <input type="email" id="email" placeholder="rajesh@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="fg">
+              <label>Phone Number</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" required />
+            </div>
+            <div class="fg">
+              <label>Budget Range</label>
+              <select id="budget" required>
+                <option value="">Select budget</option>
+                <option>Under ₹15,000</option>
+                <option>₹15,000 – ₹50,000</option>
+                <option>₹50,000 – ₹1,00,000</option>
+                <option>₹1,00,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg">
+            <label>Service Needed</label>
+            <select id="service" required>
+              <option value="">Select a service</option>
+              <option>Web Development</option>
+              <option>Mobile App (Flutter)</option>
+              <option>AI Integration</option>
+              <option>E-Commerce</option>
+              <option>Cloud & DevOps</option>
+              <option>Nursery / Farm Management System</option>
+              <option>Employee Attendance System</option>
+              <option>Order Management System</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Tell Us About Your Project</label>
+            <textarea id="message" rows="5" placeholder="Briefly describe what you want to build, your timeline, and any specific requirements..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message →</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="fs-icon">✅</div>
+          <h3>Message Received!</h3>
+          <p>We'll reach out within 2 hours on WhatsApp or email. Looking forward to working with you!</p>
+          <a href="https://wa.me/917447769553?text=Hi%20VithoTech!%20I%20just%20filled%20your%20contact%20form." target="_blank" class="btn-primary" style="margin-top:16px;display:inline-block">Chat on WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========  FOOTER  ========= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="logo" style="font-size:28px">
+          <span class="logo-v">V</span><span class="logo-rest">itho</span><span class="logo-tech">Tech</span>
+        </a>
+        <p>Transforming ideas into exceptional digital products. Pune's most trusted tech partner for startups and enterprises.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/917447769553" target="_blank" class="fs-link">WhatsApp</a>
+          <a href="mailto:vithotech@gmail.com" class="fs-link">Email</a>
+          <a href="#" class="fs-link">LinkedIn</a>
+          <a href="#" class="fs-link">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Mobile Apps</a></li>
+          <li><a href="#services">AI Integration</a></li>
+          <li><a href="#services">E-Commerce</a></li>
+          <li><a href="#services">Cloud & DevOps</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Projects</h4>
+        <ul>
+          <li><a href="#projects">Nursery Management</a></li>
+          <li><a href="#projects">Farm Inventory</a></li>
+          <li><a href="#projects">Order Management</a></li>
+          <li><a href="#projects">Plant Tracking</a></li>
+          <li><a href="#projects">Employee Attendance</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+917447769553">+91 74477 69553</a></li>
+          <li><a href="mailto:vithotech@gmail.com">vithotech@gmail.com</a></li>
+          <li><span style="color:rgba(255,255,255,0.5)">Pune, Maharashtra</span></li>
+        </ul>
+        <a href="https://wa.me/917447769553" target="_blank" class="btn-primary" style="margin-top:20px;display:inline-block;font-size:14px;padding:10px 20px">WhatsApp Us →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 VithoTech. All rights reserved.</span>
+      <span>Built in Pune 🇮🇳 — Serving Clients Worldwide</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
